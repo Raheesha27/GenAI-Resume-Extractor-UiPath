@@ -1,0 +1,26 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "09247939-0b95-4227-a709-51163611d8cc",
+      "type": "process"
+    },
+    {
+      "filePath": "Workflows\\1_DownloadResumes.xaml",
+      "uniqueId": "084c0a26-6d5d-403c-aef2-08e998e12d00",
+      "type": "process",
+      "output": {
+        "type": "object",
+        "properties": {
+          "out_resumeFiles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

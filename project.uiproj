@@ -1,0 +1,6 @@
+{
+  "Name": "GenAI_ResumeExtractor",
+  "ProjectType": "Process",
+  "Description": "Extracts resume data using GenAI and sends report to HR",
+  "MainFile": "Main.xaml"
+}
