@@ -29,7 +29,6 @@ The automation retrieves resumes from Gmail, extracts candidate information usin
 - Gmail (IMAP)
 - JSON
 - Regex
-- VB.NET
 - Microsoft Excel
 
 ---
